@@ -1,0 +1,7 @@
+{
+  "name": "FootballDatabase",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
