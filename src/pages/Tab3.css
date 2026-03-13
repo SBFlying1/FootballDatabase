@@ -1,0 +1,68 @@
+table {
+width: 75%;
+border-collapse: collapse;
+font-family: Arial, sans-serif;
+margin: 0px auto;
+}
+
+th, td {
+border: 1px solid gray;
+text-align: center;
+padding: 12px;
+}
+
+.darkgray {
+background-color: #1f1f1f;
+}
+
+.gray {
+background-color: #2e2e2e;
+}
+
+th {
+background-color: none;
+color: white;
+}
+
+/* Table Column Widths */
+.name {
+width: 30%;
+}
+
+.country {
+width: 25%;
+}
+
+.club {
+width: 30%;
+}
+
+.age {
+width: 5%;
+}
+
+.position {
+width: 10%;
+}
+
+.city {
+width: 30%;
+}
+
+.foundingyear {
+width: 15%;
+}
+
+.name2 {
+width: 35%;
+}
+
+.country2 {
+width: 30%;
+}
+
+/* Ionic */
+.searchbar {
+width: 75%;
+margin: 0px auto;
+}

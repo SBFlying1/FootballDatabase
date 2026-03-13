@@ -10,10 +10,10 @@ import {
   setupIonicReact
 } from '@ionic/react';
 import { IonReactRouter } from '@ionic/react-router';
-import { ellipse, square, triangle } from 'ionicons/icons';
-import Tab1 from './pages/Tab1';
-import Tab2 from './pages/Tab2';
-import Tab3 from './pages/Tab3';
+import { clipboardOutline, homeOutline, person } from 'ionicons/icons';
+import Players from './pages/Tab1';
+import Clubs from './pages/Tab2';
+import Managers from './pages/Tab3';
 
 /* Core CSS required for Ionic components to work properly */
 import '@ionic/react/css/core.css';
@@ -52,31 +52,31 @@ const App: React.FC = () => (
     <IonReactRouter>
       <IonTabs>
         <IonRouterOutlet>
-          <Route exact path="/tab1">
-            <Tab1 />
+          <Route exact path="/players">
+            <Players />
           </Route>
-          <Route exact path="/tab2">
-            <Tab2 />
+          <Route exact path="/clubs">
+            <Clubs />
           </Route>
-          <Route path="/tab3">
-            <Tab3 />
+          <Route path="/managers">
+            <Managers />
           </Route>
           <Route exact path="/">
-            <Redirect to="/tab1" />
+            <Redirect to="/players" />
           </Route>
         </IonRouterOutlet>
         <IonTabBar slot="bottom">
-          <IonTabButton tab="tab1" href="/tab1">
-            <IonIcon aria-hidden="true" icon={triangle} />
-            <IonLabel>Tab 1</IonLabel>
+          <IonTabButton tab="players" href="/players">
+            <IonIcon aria-hidden="true" icon={person} />
+            <IonLabel>Players</IonLabel>
           </IonTabButton>
-          <IonTabButton tab="tab2" href="/tab2">
-            <IonIcon aria-hidden="true" icon={ellipse} />
-            <IonLabel>Tab 2</IonLabel>
+          <IonTabButton tab="clubs" href="/clubs">
+            <IonIcon aria-hidden="true" icon={homeOutline} />
+            <IonLabel>Clubs</IonLabel>
           </IonTabButton>
-          <IonTabButton tab="tab3" href="/tab3">
-            <IonIcon aria-hidden="true" icon={square} />
-            <IonLabel>Tab 3</IonLabel>
+          <IonTabButton tab="managers" href="/managers">
+            <IonIcon aria-hidden="true" icon={clipboardOutline} />
+            <IonLabel>Managers</IonLabel>
           </IonTabButton>
         </IonTabBar>
       </IonTabs>
